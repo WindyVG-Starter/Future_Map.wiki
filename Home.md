@@ -12,6 +12,8 @@ Let me start my spill. This wiki will be focusing on my process on my game level
 <p align="center">
 V
 
+<p align="center">
 [[1. Theme]]
 
+<p align="center">
 [[2. Areas and Bubble Diagram]]
