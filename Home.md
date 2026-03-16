@@ -12,4 +12,4 @@ Let me start my spill. This wiki will be focusing on my process on my game level
 <p align="center">
 V
 
-[[Theme]]
+[[1. Theme]]
