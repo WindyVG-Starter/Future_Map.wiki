@@ -6,5 +6,8 @@ If you're here, that means you've either die from the most inconvenience time an
 <p align="center">
 Let me start my spill. This wiki will be focusing on my process on my game level. You can jump to any pages below
 
+<p align="center">
 |
+
+<p align="center">
 V
