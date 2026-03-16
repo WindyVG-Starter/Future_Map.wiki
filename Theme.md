@@ -2,3 +2,8 @@
 Welcome all skeletons 
 
 If you're here, that means you've either die from the most inconvenience time and place, or you just wander by. Neither the less, I'm glad that you're here!
+
+<p align="center">
+Let me start my spill. This wiki will be focusing on my process on my game level. You can jump to any pages below
+|
+V
