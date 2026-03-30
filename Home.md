@@ -15,6 +15,13 @@ V
 <p align="center">
 [[1. Theme]]
 
+<p align="center">
+[[2. Texturing]]
+
+<p align="center">
+[[3. Lighting]]
+
+
 
 
 
