@@ -16,8 +16,7 @@ V
 [[1. Theme]]
 
 <p align="center">
-[[2. Areas and Bubble Diagram]]
+[[2. Greybox]]
 
-<p align="center">
-[[3. Greybox]]
+
 
